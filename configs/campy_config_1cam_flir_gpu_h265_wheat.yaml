@@ -13,8 +13,8 @@
 #frameRate: 60
 
 # Experimental Recording paramters
-videoFolder: "./experimental_videos/reps/DD-wheat/agesync_8-7-26-rep1-DD/"
-videoFilename: "DD-wheat_agesync_8-7-26-rep1-DD.mp4"
+videoFolder: "./experimental_videos/reps/LD-wheat/agesync_11-28-26-rep10/"
+videoFilename: "LD-wheat_agesync_11-28-26-rep10.mp4"
 frameRate: 60
 
 # Testing recording times
